@@ -1,0 +1,10 @@
+/* Hero, statistic cards and bay map */
+.hero { background:var(--asphalt); color:#fff; border-radius:14px; padding:2.5rem 2rem; margin-bottom:1.75rem; border-bottom:8px dashed var(--line); }
+.hero h1 { font-size:clamp(1.8rem,4vw,2.8rem); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:1rem; margin:1rem 0 2rem; }
+.stat { background:#fff; border-radius:10px; padding:1rem 1.2rem; border-top:4px solid var(--signal); }
+.stat strong { display:block; font-size:2rem; }
+.lot { display:flex; flex-wrap:wrap; background:#39424e; padding:1rem; border-radius:10px; margin-bottom:1.75rem; row-gap:1rem; }
+.bay { width:110px; min-height:110px; padding:.6rem; color:#fff; text-align:center; border:solid #fff; border-width:3px 3px 0; }
+.bay b { display:block; font-size:1.4rem; } .bay span { display:block; font-size:.8rem; }
+.bay.available { background:#1f7a4d; } .bay.reserved { background:#8a6500; } .bay.occupied { background:#a83232; } .bay.inactive { background:#6b7280; }
